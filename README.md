@@ -29,26 +29,6 @@ I'm building **Action.RP**, a cross-platform AI roleplay & interactive storytell
 > *"Don't wait until your 30s to start swinging big."*
 
 - **Community → Cons:** Build an authentic community first, then organize large-scale **Conventions** — starting in **Türkiye**, expanding across **Europe**, and reaching **North America** — giving creators, cosplayers, and fans spaces and opportunities I wished existed starting out.
-- **Motorsport Drive:** Cut my teeth in hobby go-karting (2nd place at a TOSFED race by `0.046s`) — bringing that same competitive energy into shipping products and building something lasting.
 
 ---
 
-### 🛠️ Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-</p>
-
----
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bazir4y&show_icons=true&theme=tokyonight&hide_border=true)
-
-</div>
