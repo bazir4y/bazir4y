@@ -1,6 +1,7 @@
 <div align="center">
 
 <img src="https://count.getloli.com/@githubbazi?theme=cat-girls-yay&padding=6&offset=0&align=top&scale=2.0&pixelated=1&darkmode=auto" alt="Visitor Counter" />
+![:bazir4y](https://count.getloli.com/@:bazir4y)
 
 # Hey, I'm Baran (`Bazi`) 👋
 
