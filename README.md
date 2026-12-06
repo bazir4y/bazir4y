@@ -7,9 +7,9 @@
 **16 y/o founder & builder from Türkiye 🇹🇷**  
 Building **Action.RP**, growing a real community, and aiming for global Cons.
 
-[![Action.RP](https://img.shields.io/badge/Action.RP-actionrp.com-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://actionrp.com)
-[![Web App](https://img.shields.io/badge/Web_App-app.actionrp.com-6366F1?style=for-the-badge&logo=flutter&logoColor=white)](https://app.actionrp.com)
-[![Contact](https://img.shields.io/badge/Email-baran%40actionrp.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:baran@actionrp.com)
+<a href="https://actionrp.com">
+  <img src="https://actionrp.com/landing/action-logo-cropped.png" width="200">
+</a>
 
 </div>
 
